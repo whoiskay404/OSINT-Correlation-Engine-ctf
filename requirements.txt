@@ -1,0 +1,19 @@
+# Core
+click>=8.1
+rich>=13.7
+python-dateutil>=2.9
+
+# Pure-Python fallbacks for the Kali native tools.
+# Everything here is optional at runtime -- the engine prefers the
+# native binaries (dig, whois, exiftool, ...) and only imports these
+# when a binary is missing.
+dnspython>=2.6          # fallback resolver
+python-whois>=0.9      # fallback WHOIS (whois / whois.ripe.net protocols)
+cryptography>=42.0     # fallback TLS certificate parsing
+requests>=2.32         # HTTP probes / redirects
+beautifulsoup4>=4.12    # HTML metadata (author, generator, og:)
+networkx>=3.3          # relationship graph maths
+Pillow>=10.3           # fallback EXIF + image info
+PyMuPDF>=1.24          # fallback PDF metadata
+python-docx>=1.1       # DOCX metadata
+openpyxl>=3.1          # XLSX metadata
